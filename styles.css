@@ -178,8 +178,24 @@ a:hover { text-decoration: underline; }
 .section-lead { font-size: 17px; color: var(--text-soft); max-width: 640px; margin: 0 auto 48px; }
 
 /* ============================================================ KITS GRID */
+.kits-groups { display: flex; flex-direction: column; gap: 56px; }
+.kits-group { max-width: 1000px; margin: 0 auto; width: 100%; }
+.kits-group-head {
+  display: flex; align-items: baseline; gap: 12px; margin: 0 0 22px;
+  padding-bottom: 14px; border-bottom: 1px solid var(--border);
+}
+.kits-group-head .dot {
+  width: 12px; height: 12px; border-radius: 4px; align-self: center;
+  background: var(--c, var(--accent)); flex: none;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--c, var(--accent)) 22%, transparent);
+}
+.kits-group-title {
+  font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--c, var(--accent)); margin: 0;
+}
+.kits-group-count { font-size: 12px; font-weight: 600; color: var(--text-muted); }
 .kits-grid {
-  display: flex; flex-wrap: wrap; justify-content: center;
+  display: flex; flex-wrap: wrap; justify-content: flex-start;
   gap: 24px; max-width: 1000px; margin: 0 auto;
 }
 .kit-card {
