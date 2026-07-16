@@ -60,6 +60,8 @@ That's the whole flow. No accounts, no forms, no friction.
 - The **ZIP downloads** are published as **GitHub Release assets**, which keeps the repo lightweight, gives each kit a clean versioned download link, and lets us track downloads over time.
 - The site is **static and read-only** — nothing is collected from visitors, and there's no backend.
 
+> **Maintainer note:** The **Content Creation ("AI-Assisted Content")** kit's BOM/ZIP is not committed to the repo. It is placed manually in the local, git-ignored `agent-boms/` folder — grab it from there when publishing its GitHub Release asset.
+
 ---
 
 ## Design & branding
