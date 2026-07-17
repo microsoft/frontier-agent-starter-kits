@@ -1,6 +1,6 @@
-# Frontier Firm Agent Starter Kits
+# Business Process Agent Starter Kits
 
-A simple, browse-and-download hub for ready-to-use **Microsoft Copilot Studio / Microsoft 365 Copilot** agent templates.
+A simple, browse-and-download hub for ready-to-use **Microsoft Agent Builder / Microsoft 365 Copilot** agent templates.
 
 Each "starter kit" is a self-contained ZIP that gives you everything you need to understand, build, set up, and evaluate a production-ready agent — no guesswork, no starting from a blank page.
 
@@ -10,7 +10,7 @@ Each "starter kit" is a self-contained ZIP that gives you everything you need to
 
 Building a good Copilot agent from scratch is hard. You have to figure out the use case, gather the right knowledge files, configure it correctly, and then prove it actually works.
 
-**Frontier Firm Agent Starter Kits** packages all of that into downloadable kits. Pick an agent, download the ZIP, and you get:
+**Business Process Agent Starter Kits** packages all of that into downloadable kits. Pick an agent, download the ZIP, and you get:
 
 - 📊 **A pitch deck** — a PowerPoint explaining the agent and the business value it delivers.
 - 📁 **Example knowledge files** — sample content to ground the agent so you can see it working immediately.
@@ -25,7 +25,7 @@ Building a good Copilot agent from scratch is hard. You have to figure out the u
 - **Internal teams** standardizing how they build and roll out Copilot agents.
 - **External partners, customers, and the community** who want a proven, opinionated starting point instead of a blank canvas.
 
-If you work with Copilot Studio or Microsoft 365 Copilot and want a head start, this is for you.
+If you work with Agent Builder or Microsoft 365 Copilot and want a head start, this is for you.
 
 ---
 

@@ -1,5 +1,5 @@
 /* ============================================================
-   Frontier Firm Agent Starter Kits · landing page styles
+   Business Process Agent Starter Kits · landing page styles
    Microsoft Fluent-inspired · dark default · no external assets
    ============================================================ */
 
@@ -139,7 +139,7 @@ a:hover { text-decoration: underline; }
   display: inline-block; padding-bottom: .12em; margin-bottom: -.12em;
 }
 .hero-sub { font-size: 19px; color: var(--text-soft); max-width: 720px; margin: 0 auto 40px; }
-.hero-ctas { display: flex; gap: 12px; justify-content: center; margin-bottom: 64px; flex-wrap: wrap; }
+.hero-ctas { display: flex; gap: 12px; justify-content: center; margin-bottom: 28px; flex-wrap: wrap; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px;
   border-radius: 10px; font-weight: 600; font-size: 15px; cursor: pointer;
@@ -179,6 +179,15 @@ a:hover { text-decoration: underline; }
 
 /* ============================================================ KITS GRID */
 .kits-groups { display: flex; flex-direction: column; gap: 56px; }
+.hero-more {
+  max-width: 620px;
+  margin: 0 auto 56px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-soft);
+}
+.hero-more a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.hero-more a:hover { text-decoration: underline; }
 .kits-group { max-width: 1000px; margin: 0 auto; width: 100%; }
 .kits-group-head {
   display: flex; align-items: baseline; gap: 12px; margin: 0 0 22px;
