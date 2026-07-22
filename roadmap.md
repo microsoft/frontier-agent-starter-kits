@@ -7,7 +7,7 @@ Items are grouped by priority. Move things up as they become relevant.
 
 ## High priority
 
-- **⏳ Go live with the 11-kit version — pending teammate verification.** The new grouped, 11-kit catalog is built and committed locally but NOT yet published to the live site (https://microsoft.github.io/business-process-agent-starter-kits/). Hold off pushing to the live link until teammates finish verifying all the newly built agents. Once verified: push to `main` and publish the release assets below.
+- **⏳ Go live with the 11-kit version — pending teammate verification.** The new grouped, 11-kit catalog is built and committed locally but NOT yet published to the live site (https://microsoft.github.io/frontier-agent-starter-kits/). Hold off pushing to the live link until teammates finish verifying all the newly built agents. Once verified: push to `main` and publish the release assets below.
 - **Publish release assets for the 10 new kits.** Cards for the 10 new kits are live in `index.html`, but their download links point to `releases/latest/download/<kit>.zip` and will 404 until each `<kit>.zip` is published as a GitHub Release asset.
 
 ## Medium priority
@@ -21,6 +21,6 @@ Items are grouped by priority. Move things up as they become relevant.
 ## Done
 
 - Added 10 new kits (11 total live now): Clause Drafting, eDiscovery Review, Regulatory Tracker, Forecast Analysis, Renewal Planning, Issue Diagnosis, Service Routing, Campaign Brief, Content Creation, and Log Anomaly — cards added in `index.html` and hero stat updated to 11.
-- Published the site via GitHub Pages at https://microsoft.github.io/business-process-agent-starter-kits/.
+- Published the site via GitHub Pages at https://microsoft.github.io/frontier-agent-starter-kits/.
 - Centered the kits grid (max 3 columns, centered remainder row).
 - Wired the Job Description Agent card to a one-click latest-release download.
